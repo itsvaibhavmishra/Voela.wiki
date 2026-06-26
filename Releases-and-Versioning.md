@@ -12,8 +12,8 @@ Voela uses a small, automated release pipeline driven by GitHub Actions.
 The version lives in `version.properties` at the project root:
 
 ```
-VERSION_NAME=1.0.1
-VERSION_CODE=2
+VERSION_NAME=1.1.1
+VERSION_CODE=4
 ```
 
 Gradle reads these at build time, so this file is the only place you change the version.
@@ -47,6 +47,10 @@ Release builds are signed with a release keystore supplied through repository se
 
 If those secrets are not set, the build falls back to the debug key.
 
+## In-app updates
+
+Each published release is what the app's built-in updater looks for. Voela checks the latest GitHub release, compares it against the installed version, and offers to download and install the new APK from inside the app. This is why `VERSION_NAME` follows normal semantic versioning: the updater compares versions numerically to decide whether a release is newer.
+
 ## Downloads
 
-Published builds are on the [Releases](https://github.com/itsvaibhavmishra/Voela/releases) page.
+Published builds are on the [Releases](https://github.com/itsvaibhavmishra/Voela/releases) page. Once installed, Voela can also update itself from within the app.

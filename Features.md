@@ -57,3 +57,16 @@ Choose how stems and clips are saved:
 ## Storage shortcut
 
 Settings includes a shortcut to open your `Music/Voela` folder in the system file manager.
+
+## In-app updates
+
+Because Voela is distributed through GitHub Releases rather than a store, it can update itself.
+
+- On launch it checks once a day for a newer release and, if one exists, shows an update sheet with the version, the download size, and the changelog.
+- Tapping update downloads the new APK with a progress bar and hands it to the system installer. You can cancel mid-download; the partial file is cleaned up.
+- Tap the close button to skip a version, and Voela will not prompt for that one again.
+- You can also check manually any time from Settings, under About.
+
+## About
+
+Settings includes an About screen with the app icon, the current version, a manual "Check for updates" action, a "What's new in this version" changelog, and a link to the GitHub repository.

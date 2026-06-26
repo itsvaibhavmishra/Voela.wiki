@@ -49,3 +49,13 @@ You can start from either source on the Home screen.
 ## Open your files
 
 In **Settings**, under Storage, tap **Open Voela folder** to browse `Music/Voela` in your file manager.
+
+## Update the app
+
+Voela checks for a new release once a day and shows an update sheet when one is available.
+
+1. When prompted, tap **Update** to download and install, or the close button to skip that version.
+2. To check yourself, open **Settings**, tap **About Voela**, then **Check for updates**.
+3. If an update downloads, allow installs from Voela if Android asks, then confirm the system install prompt.
+
+You can keep using the app while it downloads, and a cancelled download is cleaned up automatically.

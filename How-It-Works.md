@@ -23,6 +23,12 @@ Voela separates vocals from the instrumental with no server involved.
 - YouTube extraction uses youtubedl-android (a yt-dlp wrapper) running on the device.
 - Voela downloads a single pre-muxed audio stream, so it does not need ffmpeg for extraction.
 
+## In-app updates
+
+- Voela queries the GitHub Releases API for the latest release and compares its version against the installed one.
+- A new release is downloaded to a private cache and handed to the system installer through a FileProvider, using the install-packages permission. No third-party update library is involved.
+- The check is throttled to once a day, and a version you dismiss is remembered so it does not prompt again.
+
 ## Formats and encoding
 
 - **M4A (AAC)** is produced with Media3 Transformer.

@@ -16,7 +16,10 @@ Voela respects YouTube's Terms of Service. Please extract only audio that you ha
 ## FAQ
 
 **Does Voela work offline?**
-Yes. Extraction needs a network connection to reach YouTube, but separating, trimming, and splitting all work offline.
+Yes. Extraction needs a network connection to reach YouTube, and the update check reaches GitHub, but separating, trimming, and splitting all work offline.
+
+**How do I update the app?**
+Voela checks for a new release once a day and prompts you when one is available. You can also check any time from Settings, under About Voela. Updates download and install from inside the app; nothing else is sent anywhere, only the version check and the APK download.
 
 **Where are my files saved?**
 Exports go to `Music/Voela`, split into `YouTube Downloads`, `Vocal Splits`, and `Audio Splits`. You can open this folder from Settings.
