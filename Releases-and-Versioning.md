@@ -12,8 +12,8 @@ Voela uses a small, automated release pipeline driven by GitHub Actions.
 The version lives in `version.properties` at the project root:
 
 ```
-VERSION_NAME=1.1.1
-VERSION_CODE=4
+VERSION_NAME=1.1.2
+VERSION_CODE=5
 ```
 
 Gradle reads these at build time, so this file is the only place you change the version.

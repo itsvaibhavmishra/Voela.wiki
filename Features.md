@@ -44,6 +44,7 @@ Before splitting vocals or audio, select the exact part of the track to process 
 
 - Six dark-mode accent colours: Purple (default), Blue, Teal, Emerald, Amber, and Rose.
 - Text and icon colours adjust per accent so contrast stays correct.
+- The app logo follows the accent too, so the whole app stays on theme.
 - The app is dark mode only by design.
 
 ## Output formats

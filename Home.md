@@ -11,7 +11,7 @@ Voela is an on-device Android audio toolkit. It extracts audio from YouTube, sep
 - **Audio splitting** into equal-length clips.
 - **Trim** to pick the exact range before processing.
 - **Library and Recents** to return to past work, with size tracking and auto-cleanup.
-- **Themes** with six dark-mode accent colours, all contrast-checked.
+- **Themes** with six dark-mode accent colours, all contrast-checked, and a logo that follows your accent.
 - **In-app updates** straight from GitHub Releases, with a changelog and one-tap install.
 - **Private by design**: processing never leaves the device.
 
